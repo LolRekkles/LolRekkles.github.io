@@ -193,9 +193,10 @@
       <p>Porting PARUS, a published GPU transformer for real-time neural spike detection, to FPGA for closed-loop epilepsy stimulation. Sized the 6-layer encoder at 2.4M parameters and about 984M MACs per inference, with all weights held on-chip.</p>
     </div>
     <div class="card">
-      <h4>FPGA real-time video pipeline</h4>
-      <div class="area">PYNQ-Z2, Vitis HLS, AXI</div>
-      <p>Real-time HDMI video pipeline on a Zynq FPGA with custom HLS image filters, sustaining 60 FPS, plus overlays so the AXI accelerators can be driven from Python.</p>
+      <h4>Protocol emulator chip <span class="tag">In progress</span></h4>
+      <div class="area">Tiny Tapeout, Verilog</div>
+      <p>A small programmable engine that drives and samples I/O pins, so UART, SPI and I2C run as firmware loaded after fabrication.</p>
+      <a class="foot" href="https://github.com/LolRekkles/tt-protocol-emulator">View on GitHub</a>
     </div>
     <div class="card">
       <h4>Custom AES instruction in LLVM</h4>
@@ -203,15 +204,14 @@
       <p>Defined a new RISC-V instruction in TableGen and compiled AES through it end to end, about 12.8× faster than software AES on the GVSoC simulator.</p>
     </div>
     <div class="card">
+      <h4>FPGA real-time video pipeline</h4>
+      <div class="area">PYNQ-Z2, Vitis HLS, AXI</div>
+      <p>Real-time HDMI video pipeline on a Zynq FPGA with custom HLS image filters, sustaining 60 FPS, plus overlays so the AXI accelerators can be driven from Python.</p>
+    </div>
+    <div class="card">
       <h4>Side-channel and fault attacks</h4>
       <div class="area">PYNQ-Z1, SPA, DPA, CPA, DFA</div>
       <p>Power analysis and template attacks on real hardware, plus a differential fault attack that recovers an RSA key, with countermeasures.</p>
-    </div>
-    <div class="card">
-      <h4>Protocol emulator chip <span class="tag">In progress</span></h4>
-      <div class="area">Tiny Tapeout, Verilog</div>
-      <p>A small programmable engine that drives and samples I/O pins, so UART, SPI and I2C run as firmware loaded after fabrication.</p>
-      <a class="foot" href="https://github.com/LolRekkles/tt-protocol-emulator">View on GitHub</a>
     </div>
     <div class="card">
       <h4>Securo, deepfake detection</h4>
