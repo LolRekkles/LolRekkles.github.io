@@ -83,6 +83,9 @@
   .entry ul{margin-top:10px;padding-left:18px;font-size:15.5px}
   .entry li+li{margin-top:4px}
 
+  .courses{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;margin-top:14px;font-size:15px;line-height:1.5}
+  .courses dt{font-weight:700}
+  .courses dd{color:var(--ink)}
   .skills{display:grid;grid-template-columns:150px 1fr;gap:14px 24px;margin-top:28px}
   .skills dt{font-weight:700;font-size:15px;padding-top:6px}
   .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -108,7 +111,8 @@
     .wrap{padding:0 20px}
     nav a:not(.keep){display:none}
     .grid{grid-template-columns:1fr}
-    .skills{grid-template-columns:1fr;gap:4px}
+    .skills,.courses{grid-template-columns:1fr;gap:4px}
+    .courses dd{margin-bottom:8px}
     .skills dd{margin-bottom:12px}
     section{padding:72px 0}
     footer .links a{margin:0 20px 0 0}
@@ -256,13 +260,21 @@
     <div class="entry">
       <div class="head"><h3>MSc Computer &amp; Embedded Systems Engineering</h3><span class="when">2025 – 2027</span></div>
       <div class="where">Delft University of Technology. GPA 8.1/10</div>
-      <ul>
-        <li>Coursework: Hardware Dependability, Computer Engineering, Modern Computer Architecture, Computer Arithmetic, Digital VLSI System on Chip, Processor Design, Real-Time Systems</li>
-      </ul>
+      <dl class="courses">
+        <dt>Digital design</dt><dd>Processor Design Project, Digital VLSI Systems on Chip, Digital CMOS Design (current), Hardware Fundamentals, Computer Arithmetic, Reconfigurable Computing Design</dd>
+        <dt>Architecture</dt><dd>Modern Computer Architectures, High-Performance and AI Architectures, Computer Engineering</dd>
+        <dt>Test</dt><dd>Hardware Dependability</dd>
+        <dt>Embedded</dt><dd>Embedded Systems Laboratory, Real-Time Systems, Software Systems, Systems Engineering</dd>
+      </dl>
     </div>
     <div class="entry">
       <div class="head"><h3>BE Electronics &amp; Communication Engineering</h3><span class="when">2018 – 2022</span></div>
-      <div class="where">Panimalar Engineering College, Chennai</div>
+      <div class="where">Panimalar Engineering College (Anna University), Chennai. CGPA 8.24/10, First Class</div>
+      <dl class="courses">
+        <dt>Digital &amp; VLSI</dt><dd>VLSI Design and Lab, Digital Electronics, Electronic Circuits I and II, Linear Integrated Circuits</dd>
+        <dt>Computing</dt><dd>Computer Architecture and Organization, Microprocessors and Microcontrollers, Embedded and Real-Time Systems, Data Structures in C</dd>
+        <dt>Signals</dt><dd>Signals and Systems, Discrete-Time Signal Processing</dd>
+      </dl>
     </div>
   </div>
 </div></section>
